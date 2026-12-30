@@ -1,0 +1,2 @@
+{"schemaVersion":1,"id":"beaconrange","version":"1.2.1","name":"Beacon Range","environment":"client","icon":"assets/beaconrange/icon.png",
+ "mixins":["beaconrange.mixins.json"],"depends":{"fabricloader":">=0.19.5","minecraft":"26.3","java":">=25"}}

@@ -1,0 +1,1 @@
+{"required":true,"package":"range.mixin","client":["BeaconMixin","ViewMixin","ChatMixin","HudMixin"],"injectors":{"defaultRequire":1}}

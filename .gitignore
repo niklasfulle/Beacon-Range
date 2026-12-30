@@ -1,0 +1,9 @@
+/build/
+/dist/
+/local/
+/.jdk-path
+*.jar
+*.class
+*.log
+.idea/
+.vscode/
